@@ -12,6 +12,6 @@
 | Buzzer | 1 | Piezo | Maybe | Alarm |
 | Capacitors | 18 | | Maybe | Decoupling for PCB |
 | Transistors | 2 | | No | |
-| Servo | 1 | SG90 (check label) | No | |
+| Servo | 1 | SM-S2309S | No | |
 | Headers | 24 | Male pin headers | Yes | For PCB later |
 | Jumper wires | 40 | M-M | Yes | |
