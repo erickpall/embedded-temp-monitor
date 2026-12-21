@@ -4,7 +4,7 @@ LiquidCrystal lcd(12, 11, 5, 4, 3, 2);
 
 void setup() {
   lcd.begin(16, 2); //16 columns, 2 rows. this talks about the lcd screen
-  lcd.print("Hello, Erick!"); //writes start at column 0 row 0
+  lcd.print("Hello, Erick!");
 }
 
 void loop() {
