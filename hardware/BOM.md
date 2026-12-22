@@ -10,7 +10,7 @@
 | Resistors | 50 | 220Ω, 1kΩ, 10kΩ, ETC| Some |  |
 | LEDs | 24 | Red/yellow/green/blue | Maybe | 5R,8Y,3B,8G |
 | Buzzer | 1 | Piezo | Maybe | Alarm |
-| Capacitors | 18 | | Yes | 1 100nF capacitor |
+| Capacitors | 1 | | Yes | 1 100nF capacitor |
 | Transistors | 2 | | No | |
 | Servo | 1 | SM-S2309S | No | |
 | Headers | 24 | Male pin headers | Yes | For PCB later |
