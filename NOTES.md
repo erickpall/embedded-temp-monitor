@@ -9,3 +9,9 @@
 - Displays "Hello, Erick!" with a seconds counter on line 2
 - Bug: screen showed bunch of P/Psi characters. Cause was a typo in the LiquidCrystal pin order in the code; wiring was correct.
 - Git lessons: sketch must be saved inside the repo folder
+- Wired a potentiometer to A0 as a stand in for the temp sensor (TMP36; comes in tomorrow)
+- Converted ADC reading to voltage and then to temp reading (in Celsius)
+    - voltage = rawValue * 5.0 / 1024.0 (10 bit ADC, 5V reference from arduino)
+    - temp = (voltage - 0.5) * 100 (subtracted 0.5 because TMP36 is at 0.5V at 0 degrees C)
+- LCD now shows "Temp:" on line 1, with the temperature reading on line 2
+- Bug: leftover characters when the number got shorter. Fixed by adding spaces after "C". 
