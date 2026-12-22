@@ -14,4 +14,8 @@
     - voltage = rawValue * 5.0 / 1024.0 (10 bit ADC, 5V reference from arduino)
     - temp = (voltage - 0.5) * 100 (subtracted 0.5 because TMP36 is at 0.5V at 0 degrees C)
 - LCD now shows "Temp:" on line 1, with the temperature reading on line 2
-- Bug: leftover characters when the number got shorter. Fixed by adding spaces after "C". 
+- Bug: leftover characters when the number got shorter. Fixed by adding spaces after "C".
+
+## Dec 22, 2026
+- Added comments to code explaining the conversion formula
+- Added "Temp:" and "Voltage:" to serial print for clarity
