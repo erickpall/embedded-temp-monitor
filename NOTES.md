@@ -19,3 +19,7 @@
 ## Dec 22, 2026
 - Added comments to code explaining the conversion formula
 - Added "Temp:" and "Voltage:" to serial print for clarity
+- Swapped potentiometer stand in for TMP36
+- Room Reading: 20.80 degrees celsius at 0.71V
+- Noise without averaging: about 19-21 degrees celsius (No 100nF cap installed yet)
+- Pinch test: rose to 24-25 degrees celsius 
