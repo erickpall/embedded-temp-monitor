@@ -21,5 +21,24 @@
 - Added "Temp:" and "Voltage:" to serial print for clarity
 - Swapped potentiometer stand in for TMP36
 - Room Reading: 20.80 degrees celsius at 0.71V
-- Noise without averaging: about 19-21 degrees celsius (No 100nF cap installed yet)
+- Noise without averaging: about 19-21 degrees celsius watching by eye (No 100nF cap installed yet)
 - Pinch test: rose to 24-25 degrees celsius 
+
+| Version | Range | Average |
+|---------|-------|---------|
+| No Averaging | 4.40°C | 19.89°C |
+| Averaging, trial 1 | 0.73°C | 20.07°C |
+| Averaging, delay (2) | 0.78°C | 20.09°C |
+| Averaging, trial 2 | 0.88°C | 20.02°C |
+
+- Averaging works by getting 10 readings added together and dividing that by 10.0 to store it as a float variable
+- Tested effectiveness by grabbing 13-18 data points and comparing how precise each version is
+- Averaging cut the range from 4.40°C to under 1.00°C; delay(2) had no substantial effect so it was cut
+- Sensor is not calibrated so averaging improved precision, accuracy cannot be determined
+- Bugs: 
+    1. The counter and total were the same variable so the loop ran 0 times
+    - Fix : using rawValue instead of a separate counting variable failed the <= 9 condition so it skipped the loop, a separate counting variable was put in place instead
+    2. sum = rawValue + i didn't accumulate
+    - Fix : i is the counting variable, so it would only add 0,1,2,etc. Switched i with sum so it did not overwrite the old total
+    3. rawValue did not exist outside the loops scope
+    - Fix : After grabbing the cumulative sum, a separate "average" was written outside the braces to be divided and displayed
